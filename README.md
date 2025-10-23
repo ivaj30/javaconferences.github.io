@@ -98,6 +98,7 @@ Missing a conference, seeing an issue, or something needs an update? Send a pull
 | [BaselOne](https://baselone.org/) | Basel, Switzerland | no | 15-16 October 2025 | [Link](https://sessionize.com/baselone25/) (Closed 1 April 2025) |
 | [I Code Java Africa](https://j-sa.co/) | Johannesburg, South Africa | no | 15-16 October 2025 | [Link](https://j-sa.co/) (Closed 1 July 2025) |
 | [DEVJVM](https://devjvm.com/) | Barranquilla, Colombia | no | 25 October 2025 | [Link](https://sessionize.com/devjvm/) (Closed 30 June 2025) |
+| [Heapon](https://heapcon.io/2025) | Belgrade, Serbia | yes | 30-31 October 2025 | [Link](https://heapcon.io/2025/call-for-speakers#cfsForm) (Closed 1 June, 2025) |
 | [ChurConf](https://churconf.com) | Auckland, New Zealand | no | 2 November 2025 | [Link](https://docs.google.com/forms/d/e/1FAIpQLSczi302jwFllDZCNLhWU8kFWCxLfJR2CtpM_KbFD-V0pUSz2w/viewform) (Closed 31 July 2025) |
 | [W-JAX](https://jax.de/muenchen) | Munich, Germany | yes | 3-7 November 2025 | [Link](https://callforpapers.sandsmedia.com/) (Closed 12 May 2025) |
 | [XtremeJ](https://xtremej.dev/2025/) | online | no | 4 November 2025 | [Link](https://xtremej.dev/2025/speakers/) (Closed 20 September, 2025) |
@@ -108,7 +109,6 @@ Missing a conference, seeing an issue, or something needs an update? Send a pull
 | [QCon San Francisco](https://qconsf.com/) | San Francisco, USA | no |17-21 November 2025| By invitation |
 | [JakartaOne Livestream 2025](https://jakartaone.org/2025/) | online | no | 2 December 2025 | [Link](https://sessionize.com/jakartaone-livestream-2025/) (Closed 15 September, 2025) |
 | [Ya!vaConf](https://yavaconf.com/en/) | Warsaw, Poland | yes | 4-5 December 2025 | [Link](https://forms.gle/nKreGcpfzx4zsLhU7) (Closed 30 September, 2025) |
-
 
 ## Archive
 
